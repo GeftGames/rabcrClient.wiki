@@ -7,6 +7,7 @@
 - [Character](https://github.com/GeftGames/rabcrClient/wiki/Character)
 - [Settings](https://github.com/GeftGames/rabcrClient/wiki/Settings)
 - [Languages](https://github.com/GeftGames/rabcrClient/wiki/languages)
+- [Informations](https://github.com/GeftGames/rabcrClient/wiki/Informations)
 ## Game
 
 # General info
