@@ -33,7 +33,7 @@
 - Solid blocks (eg. dirt, stone, sand, …)
 - Top blocks (eg. leaves, grass, machines, some flowers, …)
 - Mob layer (chicken, rabbit, parrot, fish)
-- Special plants layer for special growing plants (eg. flax, strawberry, raspberry, blueberry, wheat, … )
+- Special plants layer for special growing plants, it can be included into top layer (eg. flax, strawberry, raspberry, blueberry, wheat, … )
 
 ## Sunlight and shadows
 - Sunlight is defined like long vertical sunbeam from somewhere up down to first solid block
