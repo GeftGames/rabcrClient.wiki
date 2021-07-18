@@ -6,7 +6,7 @@
 ## Languages
 - Black ones are better translated
 - Red ones are not so good translated or need to improve text render
-- Flag of counties - where the language is spoken
+- Flag(s) of counties - where the language is spoken
 
 ## Report bad translations
 - If you find some mistake in translation, let us know
