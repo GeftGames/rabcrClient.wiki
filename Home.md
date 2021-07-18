@@ -3,6 +3,7 @@
 ### Menu singleplayer
 - [Menu singleplayer](https://github.com/GeftGames/rabcrClient/wiki/Menu-singleplayer)
 - [Add new world](https://github.com/GeftGames/rabcrClient/wiki/Creating-new-world)
+- [Edit new world](https://github.com/GeftGames/rabcrClient/wiki/Editing-existing-worlds)
 
 ### Others
 - [Character](https://github.com/GeftGames/rabcrClient/wiki/Character)
