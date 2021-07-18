@@ -2,7 +2,7 @@
 
 # Add new world
 - Adding new world
-- (Wiki add new world window)[https://github.com/GeftGames/rabcrClient/wiki/Creating-new-world]
+- [Wiki add new world window](https://github.com/GeftGames/rabcrClient/wiki/Creating-new-world)
 
 # Folder
 - Open Windows explorer with folder where are worlds saved
