@@ -6,5 +6,5 @@
 - No adds included
 
 # Reporting
-- report error or bad translate of something is anonymous
+- report error or bad translate is anonymous
  
