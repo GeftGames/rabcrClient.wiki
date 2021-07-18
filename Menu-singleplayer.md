@@ -12,7 +12,7 @@
 - Edit world
 
 ### Generate
-- By clicking to the button world will be generated. It's fast action smaller about one second.
+- By clicking to the button world will be generated. It's fast action - about one second.
 
 ### Play
 - Start playing singleplayer game
