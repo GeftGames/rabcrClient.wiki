@@ -1,5 +1,3 @@
-Welcome to the rabcr wiki!
-
 # Wiki pages 
 ## Menu
 ### Menu singleplayer
