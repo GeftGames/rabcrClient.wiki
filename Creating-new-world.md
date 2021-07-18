@@ -2,8 +2,8 @@
 
 ## Name of world
 - Normal plain text like "New world" or you can make text rich with GeDo tags (something like simplified html)
-- Example GeDo: "My <Bold> new </Bold> world"
-- Example HTML (not working in the game, just example): "My <b> new </b> world"
+- Example GeDo: "`My <Bold> new </Bold> world`"
+- Example HTML (not working in the game, just example): "`My <b> new </b> world`"
 - Display as: "My **new ** world"
 - More info you can find in Show spoiler -> Help with GeDo
 
