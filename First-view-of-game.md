@@ -21,7 +21,7 @@
 - you can destroy or place item just to a certain distance. I think that blocks further to player are destroying slower
 
 # Terrain
-- Terrain is formed by 16×16 blocks (In the setting zoom 1× means 16pixel per block, 2× means 32pixel per block, ...)
+- Terrain is formed by 16×16 blocks (In the setting zoom 1× means 16 pixels per block (width), 2× means 32pixel per block, ...)
 
 ## Terrain layers
 - Terrain is formed by five layers
