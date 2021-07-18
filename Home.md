@@ -1,6 +1,6 @@
-Welcome to the rabcr wiki!
+# Welcome to the rabcr wiki!
 
-# Menu
+## Menu
 [Add new world](https://github.com/GeftGames/rabcrClient/wiki/Creating-new-world)
 
-# Game
+## Game
