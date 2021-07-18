@@ -10,7 +10,9 @@
 - [Settings](https://github.com/GeftGames/rabcrClient/wiki/Settings)
 - [Languages](https://github.com/GeftGames/rabcrClient/wiki/languages)
 - [Informations](https://github.com/GeftGames/rabcrClient/wiki/Informations)
+
 ## Game
+- [First view](https://github.com/GeftGames/rabcrClient/wiki/First-view-of-game)
 
 # General info
 - [Privacy, adds, collecting, ...](https://github.com/GeftGames/rabcrClient/wiki/General-info)
