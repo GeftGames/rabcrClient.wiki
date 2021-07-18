@@ -7,7 +7,7 @@
 # Folder
 - Open Windows explorer with folder where are worlds saved
 
-#World
+# World
 ### Toothed wheel
 - Edit world
 
