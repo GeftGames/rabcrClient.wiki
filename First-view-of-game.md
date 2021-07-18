@@ -22,14 +22,19 @@
 # Terrain
 - Terrain is formed by 16×16 blocks (In the setting zoom 1× means 16pixel per block, 2× means 32pixel per block, ...)
 
-### Terrain layers
+## Terrain layers
 - Terrain is formed by five layers
 - Each block has assigned a layer 
 - Two blocks from same layer cannot be in same position in one layer
+- if you have solid block than you can have in some position top and back block (dirt or leaves on the wood)
 
 ### Layers
 - Background blocks (eg. Wood, stone backgrounds, …)
 - Solid blocks (eg. dirt, stone, sand, …)
 - Top blocks (eg. leaves, grass, machines, some flowers, …)
 - Mob layer (chicken, rabbit, parrot, fish)
-- Special plants layer for special growing plants (eg. flax, strawberry, raspberry, blueberry, wheat, ..)
+- Special plants layer for special growing plants (eg. flax, strawberry, raspberry, blueberry, wheat, … )
+
+## Sunlight and shadows
+- Sunlight is defined like long vertical sunbeam from somewhere up down to first solid block
+- Shadows are between first top block (eg. leaves) from top to first solid block (eg. dirt with grass)
