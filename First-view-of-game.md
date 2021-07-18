@@ -18,6 +18,7 @@
 # Player in the centre
 - Player is wearing clothes
 - Hand is moving towards mouse
+- you can destroy or place item just to a certain distance. I think that blocks further to player are destroying slower
 
 # Terrain
 - Terrain is formed by 16×16 blocks (In the setting zoom 1× means 16pixel per block, 2× means 32pixel per block, ...)
